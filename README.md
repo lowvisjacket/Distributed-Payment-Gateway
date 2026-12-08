@@ -1,6 +1,6 @@
 # Distributed Payment Gateway
 
-[![CI](https://github.com/lowvisjacket/Distributed-Payment-Gateway/actions/workflows/ci.yaml/badge.svg)](https://github.com/lowvisjacket/Distributed-Payment-Gateway/actions/workflows/ci.yaml) [![Release](https://img.shields.io/github/v/release/lowvisjacket/Distributed-Payment-Gateway)](https://github.com/lowvisjacket/Distributed-Payment-Gateway/releases/latest) ![Java 21](https://img.shields.io/badge/Java-21-blue) ![Spring Boot 4.1](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?logo=springboot&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
+[![CI](https://github.com/lowvisjacket/Distributed-Payment-Gateway/actions/workflows/ci.yaml/badge.svg)](https://github.com/lowvisjacket/Distributed-Payment-Gateway/actions/workflows/ci.yaml) [![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/lowvisjacket/Distributed-Payment-Gateway/releases/latest) ![Java 21](https://img.shields.io/badge/Java-21-blue) ![Spring Boot 4.1](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?logo=springboot&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
 A Spring Boot REST API for customer and business accounts with internal wallets, idempotent transfers, scheduled payment settlement, and signed webhooks. Payments move funds between wallet records in this application; this project does not connect to a card network, bank, or external payment provider.
 
